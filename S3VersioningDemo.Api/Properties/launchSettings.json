@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "S3VersioningDemo.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:51128;http://localhost:51129"
+    }
+  }
+}

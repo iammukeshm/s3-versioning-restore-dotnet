@@ -1,0 +1,48 @@
+## .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.log
+
+## Visual Studio
+.vs/
+*.sln.docstates
+
+## Rider
+.idea/
+
+## User-specific files
+*.rsuser
+*.user
+*.userosscache
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Mac
+.DS_Store
+
+## AWS
+.aws/
